@@ -1,1 +1,0 @@
-R^2 Score (deltaz): 0.9125
